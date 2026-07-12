@@ -18,7 +18,11 @@ pip install -r requirements.txt
 
 # Функции
 /docs можно протетить все функции
+
 /search/?query={ТЕКСТ_ЗАПРОСА}&limit=20 для поиска документов
+
 /documents/{doc_id} для удаления документа по id
+
 /health для проверки статуса Elasticsearch
+
 /sync для выполнения принудительной синхронизации с Elasticsearch
